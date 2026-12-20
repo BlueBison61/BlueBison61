@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello, I'm BlueBison61
 
-<!--
-**BlueBison61/BlueBison61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Playing with embedded hardware
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- web performance
+- CLI design
+- clean code
+- 📚 Learning C# and Lua
+- 🔨 Building a notes app
+- 🧪 Exploring APIs
+- 🔭 Currently building a notes app
+- 💬 Ask me about databases
+- ⚡ I own more keyboards than desks.
